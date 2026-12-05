@@ -1,0 +1,98 @@
+[
+  {
+    "scenario": "rare",
+    "policy": "fixed",
+    "reps": 200,
+    "audit_rate": 0.15000249999999996,
+    "truth": 0.0044274999999999965,
+    "hoeffding": 0.20517019112147433,
+    "certificate": 0.010856595061739272,
+    "hoeffding_failure": 0,
+    "certificate_failure": 0,
+    "fraction_certified_below_2pct": 0.7053983333333325
+  },
+  {
+    "scenario": "rare",
+    "policy": "context",
+    "reps": 200,
+    "audit_rate": 0.150065,
+    "truth": 0.0044274999999999965,
+    "hoeffding": 0.30570667557110065,
+    "certificate": 0.010436320742625562,
+    "hoeffding_failure": 0,
+    "certificate_failure": 0,
+    "fraction_certified_below_2pct": 0.6752520833333333
+  },
+  {
+    "scenario": "abrupt",
+    "policy": "fixed",
+    "reps": 200,
+    "audit_rate": 0.15037958333333334,
+    "truth": 0.018417916666666673,
+    "hoeffding": 0.21931463556591893,
+    "certificate": 0.029852307204211833,
+    "hoeffding_failure": 0,
+    "certificate_failure": 0.005,
+    "fraction_certified_below_2pct": 0.4582266666666666
+  },
+  {
+    "scenario": "abrupt",
+    "policy": "context",
+    "reps": 200,
+    "audit_rate": 0.1503908333333333,
+    "truth": 0.018417916666666673,
+    "hoeffding": 0.3197927866822117,
+    "certificate": 0.032404083249355765,
+    "hoeffding_failure": 0,
+    "certificate_failure": 0.015,
+    "fraction_certified_below_2pct": 0.33417625
+  },
+  {
+    "scenario": "recurring",
+    "policy": "fixed",
+    "reps": 200,
+    "audit_rate": 0.15011041666666666,
+    "truth": 0.0134,
+    "hoeffding": 0.2142174133436967,
+    "certificate": 0.02343949574000774,
+    "hoeffding_failure": 0,
+    "certificate_failure": 0.015,
+    "fraction_certified_below_2pct": 0.10395499999999996
+  },
+  {
+    "scenario": "recurring",
+    "policy": "context",
+    "reps": 200,
+    "audit_rate": 0.15033458333333335,
+    "truth": 0.0134,
+    "hoeffding": 0.31473028668221154,
+    "certificate": 0.025572939452577246,
+    "hoeffding_failure": 0,
+    "certificate_failure": 0.015,
+    "fraction_certified_below_2pct": 0.04984708333333333
+  },
+  {
+    "scenario": "anti_context",
+    "policy": "fixed",
+    "reps": 200,
+    "audit_rate": 0.14972291666666668,
+    "truth": 0.018975416666666668,
+    "hoeffding": 0.21988685778814124,
+    "certificate": 0.030570422387365525,
+    "hoeffding_failure": 0,
+    "certificate_failure": 0.005,
+    "fraction_certified_below_2pct": 0.00092125
+  },
+  {
+    "scenario": "anti_context",
+    "policy": "context",
+    "reps": 200,
+    "audit_rate": 0.14979374999999995,
+    "truth": 0.018975416666666668,
+    "hoeffding": 0.32025945334887845,
+    "certificate": 0.034145173027178496,
+    "hoeffding_failure": 0,
+    "certificate_failure": 0.015,
+    "fraction_certified_below_2pct": 0.0024520833333333335
+  }
+]
